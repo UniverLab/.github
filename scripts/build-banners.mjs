@@ -71,6 +71,8 @@ const BANNERS = [
 // The experiments, as on univerlab.org: number, name, chalk-legible essence, tagline.
 const PROJECTS = [
   { id: 'canopy', number: 'EXP-001', name: 'Canopy', accent: '#3cc7bd', tagline: 'A graph engine for AI coding agents — every harness, one workflow.' },
+  { id: 'letria', plate: 'texforge', number: 'EXP-002', name: 'Letria', accent: '#e06f7a', tagline: 'A unified LaTeX workspace — writing, diagrams, and PDFs in one self-contained tool.' },
+  // Kept until univerlab.org moves to /letria (formerly TeXForge).
   { id: 'texforge', number: 'EXP-002', name: 'TeXForge', accent: '#e06f7a', tagline: 'A unified LaTeX workspace — writing, diagrams, and PDFs in one self-contained tool.' },
   { id: 'gitkit', number: 'EXP-003', name: 'GitKit', accent: '#e683c9', tagline: 'Guided git repository setup — hooks, ignores, attributes, and config in one flow.' },
   { id: 'ghscaff', number: 'EXP-004', name: 'ghScaff', accent: '#62c4ec', tagline: 'An interactive wizard that scaffolds and enforces conventions on GitHub repositories.' },
