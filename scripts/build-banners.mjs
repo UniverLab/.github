@@ -83,6 +83,7 @@ const PROJECTS = [
   { id: 'quorum', number: 'EXP-008', name: 'Quorum', accent: '#e6b24a', tagline: 'Serverless planning poker — share a link, estimate together, no sign-up.' },
   { id: 'facetmedia', number: 'EXP-009', name: 'facetMedia', accent: '#e8c547', tagline: 'Creation tools for agents — each in its own pinned environment, with verified output.' },
   { id: 'facetmedia-registry', plate: 'facetmedia', number: 'EXP-009', name: 'facetMedia Registry', accent: '#e8c547', tagline: 'Every package and viewer facet installs, each one versioned on its own.' },
+  { id: 'basamento', number: 'EXP-010', name: 'Basamento', accent: '#d19a70', tagline: 'A declarative RAG engine — the whole pipeline in one file, measured with your own questions.' },
 ];
 
 // ── Layout constants ────────────────────────────────────────────────────────
